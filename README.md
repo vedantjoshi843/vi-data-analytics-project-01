@@ -62,3 +62,22 @@ VI_DATA_ANALYTICS/
 ├── professional_dashboard.py
 ├── create_report_v3.py
 └── vi_logo.png
+---
+
+## 📊 Dashboard Preview
+
+![Professional Dashboard](reports/professional_dashboard.png)
+
+## 📈 Monthly Sales Analysis
+
+![Monthly Sales Chart](reports/v3_monthly_chart.png)
+
+## 🏆 Product Performance Analysis
+
+![Product Performance Chart](reports/v3_product_chart.png)
+
+## 🏢 VI DATA ANALYTICS Brand
+
+![VI Logo](vi_logo.png)
+
+---

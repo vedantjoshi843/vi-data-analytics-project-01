@@ -62,7 +62,7 @@ VI_DATA_ANALYTICS/
 ├── professional_dashboard.py
 ├── create_report_v3.py
 └── vi_logo.png
----
+```
 
 ## 📊 Dashboard Preview
 

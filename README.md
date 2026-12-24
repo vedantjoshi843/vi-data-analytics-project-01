@@ -66,15 +66,16 @@ VI_DATA_ANALYTICS/
 
 ## 📊 Dashboard Preview
 
-![Professional Dashboard](reports/professional_dashboard.png)
+![Professional Dashboard](professional_dashboard.png)
+
 
 ## 📈 Monthly Sales Analysis
 
-![Monthly Sales Chart](reports/v3_monthly_chart.png)
+![Monthly Sales Chart](v3_monthly_chart.png)
 
 ## 🏆 Product Performance Analysis
 
-![Product Performance Chart](reports/v3_product_chart.png)
+![Product Performance Chart](v3_product_chart.png)
 
 ## 🏢 VI DATA ANALYTICS Brand
 

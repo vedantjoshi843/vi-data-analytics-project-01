@@ -81,3 +81,4 @@ VI_DATA_ANALYTICS/
 ![VI Logo](vi_logo.png)
 
 ---
+Note: This project uses synthetic demo data for portfolio and educational purposes. It does not represent actual client data.
